@@ -9,7 +9,9 @@ El ManagerController se encarga de iniciar el sistema, gestionando la creacion d
 ```C#
 public List<Unidad> unidades = new List<Unidad>();              // Lista de unidades
 public GameObject prefabBtnUnidad;                              // Prefab del boton
+public GameObject prefabUIGambit;                               // Prefab del gambit
 public Transform rootUIUnidades;                                // Root de la UI de las unidades
+public Transform rootUIGambit;					// Root de la UI del gambit
 public List<Transform> rootUIGambits = new List<Transform>();	// Root de la UI de los gambits
 ```
 
