@@ -14,7 +14,7 @@ Fork el repositorio.
 Abrir la escena _**Alexandria**_ .
 Presionar Enter.
 
-Se generaran unas unidades aleatoriamente. Cada unidad tendra un sistema gambit. Las unidades ejecutaran un comando u otro dependiendo de sus gambits.
+Se generaran unas unidades aleatoriamente. Cada unidad tendra un sistema gambit. Las unidades ejecutaran un comando u otro dependiendo de sus gambits. Para mas informacion ver el apartado [Explicacion][1] .
 
 ---
 
@@ -40,3 +40,4 @@ El proyecto se compone de 3 directorios base:
 
 ---
 
+[1]: https://github.com/MoonAntonio/gambits/wiki/Explicacion
