@@ -34,6 +34,7 @@ public void AbrirInterfazUnidad(int n){} // Abre la interfaz de la unidad
 
 ```C#
 private void GenerarUnidades(Transform root){} // Genera unidades aleatoriamente
+private void GenerarGambits(int id){} // Genera los gambits de la unidad
 private void CerrarPaneles(){} // Cierra los paneles
 private void AbrirPanel(int id){} // Abre el panel indicado
 ```
