@@ -1,1 +1,45 @@
-s
+## Funcionamiento
+
+El ManagerController se encarga de iniciar el sistema, gestionando la creacion de unidades y de sus respectivas variaciones.
+
+---
+
+## Variables Publicas
+
+```C#
+public List<Unidad> unidades = new List<Unidad>();          // Lista de unidades
+public GameObject prefabBtnUnidad;                          // Prefab del boton
+public Transform rootUIUnidades;                            // Root de la UI de las unidades
+```
+
+---
+
+## Inicializadores
+
+```C#
+private void Start(){} // Inicializa ManagerController
+```
+
+---
+
+## Metodos Publicos
+
+```C#
+
+```
+
+---
+
+## Metodos Privados
+
+```C#
+private void GenerarUnidades(Transform root){} // Genera unidades aleatoriamente
+```
+
+---
+
+## Funcionalidad
+
+```C#
+private List<string> GetMagias(int id){} // Obtiene las magias de la unidad
+```
