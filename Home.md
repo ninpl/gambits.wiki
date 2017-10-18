@@ -1,8 +1,24 @@
 ## Wiki Proyecto Gambits!!
 
 Despues de la investigacion del S.Gambit (Mas info [aqui](https://moonantonio.github.io/post/2017/dev/013/)), me propuse desarrollar una pequeña prueba.
+Unity 2017.1.1p2 y VS 2017
 
 ---
+
+## Como usar
+
+Fork el repositorio.
+
+`git clone https://github.com/MoonAntonio/gambits.git`
+
+Abrir la escena _**Alexandria**_ .
+Presionar Enter.
+
+Se generaran unas unidades aleatoriamente. Cada unidad tendra un sistema gambit. Las unidades ejecutaran un comando u otro dependiendo de sus gambits.
+
+---
+
+## Directorios
 
 El proyecto se compone de 3 directorios base:
 
