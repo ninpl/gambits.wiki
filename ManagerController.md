@@ -13,7 +13,7 @@ public GameObject prefabUIContenedor;				// Prefab del contenedor de los gambits
 public GameObject prefabUIGambit;                               // Prefab del gambit
 public Transform rootUIUnidades;                                // Root de la UI de las unidades
 public Transform rootUIGambit;					// Root de la UI del gambit
-public List<Transform> rootUIGambits = new List<Transform>();	// Root de la UI de los gambits
+public List<Transform> uiGambits = new List<Transform>();	// Root de la UI de los gambits
 ```
 
 ---
