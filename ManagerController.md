@@ -25,7 +25,7 @@ private void Start(){} // Inicializa ManagerController
 ## Metodos Publicos
 
 ```C#
-
+public void AbrirInterfazUnidad(int n){} // Abre la interfaz de la unidad
 ```
 
 ---
@@ -34,6 +34,8 @@ private void Start(){} // Inicializa ManagerController
 
 ```C#
 private void GenerarUnidades(Transform root){} // Genera unidades aleatoriamente
+private void CerrarPaneles(){} // Cierra los paneles
+private void AbrirPanel(int id){} // Abre el panel indicado
 ```
 
 ---
