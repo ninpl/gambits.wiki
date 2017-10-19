@@ -32,6 +32,8 @@ El proyecto se compone de 3 directorios base:
 
 * * * **Clase**: Clases.
 
+* * * **Comun**: Scripts comunes.
+
 * * * **MaquinaEstados**: Maquina de estados.
 
 * * * * **Estados**: Estados de la maquina de estados.
